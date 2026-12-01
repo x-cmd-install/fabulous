@@ -1,59 +1,19 @@
-- repo: kali_rolling
-  subrepo: main
+- repo: spack
   srcname: fabulous
-  binnames:
-    - python3-fabulous
   visiblename: fabulous
-  version: 0.4.0
-  origversion: 0.4.0+dfsg1-1
-  status: outdated
+  version: master
+  origversion: null
+  status: rolling
   maintainers:
-    - team+python@tracker.debian.org
-    - jcc@debian.org
-  categories:
-    - misc
-- repo: pardus_21
-  subrepo: main
+    - fpruvost@spack
+- repo: spack
   srcname: fabulous
-  binnames:
-    - python3-fabulous
   visiblename: fabulous
-  version: 0.3.0
-  origversion: 0.3.0+dfsg1-8
-  status: outdated
+  version: 1.1.6
+  origversion: null
+  status: newest
   maintainers:
-    - team+python@tracker.debian.org
-    - jcc@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: fabulous
-  binnames:
-    - python3-fabulous
-  visiblename: fabulous
-  version: 0.4.0
-  origversion: 0.4.0+dfsg1-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - jcc@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: fabulous
-  binnames:
-    - python3-fabulous
-  visiblename: fabulous
-  version: 0.4.0
-  origversion: 0.4.0+dfsg1-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - jcc@debian.org
-  categories:
-    - misc
+    - fpruvost@spack
 - repo: aur
   srcname: fabulous-git
   binname: fabulous-git
@@ -178,20 +138,62 @@
     - jcc@debian.org
   categories:
     - misc
-- repo: pureos_amber
-  subrepo: amber/main
+- repo: kali_rolling
+  subrepo: main
+  srcname: fabulous
+  binnames:
+    - python3-fabulous
+  visiblename: fabulous
+  version: 0.4.0
+  origversion: 0.4.0+dfsg1-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - jcc@debian.org
+  categories:
+    - misc
+- repo: pardus_21
+  subrepo: main
   srcname: fabulous
   binnames:
     - python3-fabulous
   visiblename: fabulous
   version: 0.3.0
-  origversion: 0.3.0+dfsg1-6
+  origversion: 0.3.0+dfsg1-8
   status: outdated
   maintainers:
-    - python-modules-team@lists.alioth.debian.org
+    - team+python@tracker.debian.org
     - jcc@debian.org
   categories:
-    - python
+    - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: fabulous
+  binnames:
+    - python3-fabulous
+  visiblename: fabulous
+  version: 0.4.0
+  origversion: 0.4.0+dfsg1-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - jcc@debian.org
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: fabulous
+  binnames:
+    - python3-fabulous
+  visiblename: fabulous
+  version: 0.4.0
+  origversion: 0.4.0+dfsg1-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - jcc@debian.org
+  categories:
+    - misc
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: fabulous
@@ -262,22 +264,6 @@
     - jcc@debian.org
   categories:
     - misc
-- repo: spack
-  srcname: fabulous
-  visiblename: fabulous
-  version: master
-  origversion: null
-  status: rolling
-  maintainers:
-    - fpruvost@spack
-- repo: spack
-  srcname: fabulous
-  visiblename: fabulous
-  version: 1.1.6
-  origversion: null
-  status: newest
-  maintainers:
-    - fpruvost@spack
 - repo: ubuntu_14_04
   subrepo: trusty/universe
   srcname: fabulous
