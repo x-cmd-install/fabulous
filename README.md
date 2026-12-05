@@ -37,7 +37,7 @@ Total: **6,157** lines of code across **44** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 357 · **Forks**: 33 · **Open issues**: 11 · **Contributors**: 8
+- **Stars**: 358 · **Forks**: 33 · **Open issues**: 11 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -47,30 +47,18 @@ Total: **6,157** lines of code across **44** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-14 | 0 | 0 | 0 | 0 | 0 | 1 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-15 | 0 | 0 | 0 | 0 | 0 | 1 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [fabulous-0.4.0.tar.gz](https://github.com/jart/fabulous/releases/download/0.4.0/fabulous-0.4.0.tar.gz) | 573.6 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **31** distros on [repology.org](https://repology.org/project/fabulous). **1** are ✅ on the latest upstream release, **28** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.4.0` | ⚠️ outdated |
-| Debian 14 | `0.4.0` | ⚠️ outdated |
-| Debian 13 | `0.4.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.4.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.4.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -81,4 +69,4 @@ Install metadata for fabulous lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:37:35Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:30:15Z._
